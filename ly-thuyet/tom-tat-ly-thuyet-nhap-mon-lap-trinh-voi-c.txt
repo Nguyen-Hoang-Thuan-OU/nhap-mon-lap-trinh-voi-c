@@ -1,11 +1,12 @@
 ﻿[PHI LỘ]
 
-―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+૮• ᴥ •ა
+|￣U U￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣|
 │	Theo phong tục từ xa xưa, ngày khai xuân, khai bút, xuất hành, khai trương mở hàng	│
 │	bắt đầu sau năm mới là vô cùng ý nghĩa và quan trọng.					│
 │	Chọn được ngày đẹp, giờ tốt để thực hiện sẽ giúp cho mọi công việc, làm ăn suôn sẻ,	│
 │	“xuôi chèo mát mái”, “đầu xuôi đuôi lọt”, thuận lợi trong suốt một năm mới.		│
-―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+|_______________________________________________________________________________________________|
 
 => Ngày đầu tiên bước vào thế giới lập trình một cách CHUYÊN NGHIỆP.
 
@@ -631,7 +632,7 @@ Một hệ thống có thể có sự tham gia của rất nhiều lập trình 
 
 ------------------------------------------------------------
 
-* Cú pháp con lạc đà (Camel Case Notation) / Cú pháp iPhone - trong ngôn ngữ Java: chữ cái đầu tiên viết thường, những chữ cái còn lại viết hoa đầu từ.
+* Cú pháp con lạc đà (Camel Case Notation / lowerCamelCase) / Cú pháp iPhone - trong ngôn ngữ Java: chữ cái đầu tiên viết thường, những chữ cái còn lại viết hoa đầu từ.
 
 	- Tên biến: đại diện cho một giá trị.
 
@@ -731,7 +732,7 @@ Một hệ thống có thể có sự tham gia của rất nhiều lập trình 
 
 	* Partition (Logical Hard Drive): ổ đĩa sẽ được chia thành nhiều phần nhỏ hơn, được gọi là phân vùng. Mục đích là để dễ quản lý hơn.
 
-* Hệ điều hành (Operation System): hệ điều hành Windows là một phần mềm được cài vào phân vùng đầu tiên - Boot sector (ổ đĩa C) trong ổ đĩa, phải luôn luôn được hoạt động để quản lý toàn bộ hoạt động của máy tính.
+* Hệ điều hành (Operating System): hệ điều hành Windows là một phần mềm được cài vào phân vùng đầu tiên - Boot sector (ổ đĩa C) trong ổ đĩa, phải luôn luôn được hoạt động để quản lý toàn bộ hoạt động của máy tính.
 
 	Ví dụ:
 		Toàn nhà nguyên khối	≈	Ổ đĩa
@@ -1360,11 +1361,11 @@ Bản chất: dựa trên vị trí giá trị.
 
 Muốn tính toán thì cần:
 	- Hệ đếm và con số/toán hạng/số hạng/giá trị/đại lượng (Operand).
-	- Phép tính số học/toán tử - công, trừ, nhân, chia nguyên / dư (Operator).
-	- Phép tính quan hệ/so sánh số lượng (Relational Operator): >, >=, <, <=, ==, !=
+	- Phép tính số học/toán tử - công, trừ, nhân, chia nguyên/dư (Operator).
+	- Phép tính quan hệ/so sánh số lượng (Relational Operator/Comparison Operator): >, >=, <, <=, ==, !=
 	- Phép gán (Assignment Operator): =, +=, -=, *=, /=, %=
 	- Phép tăng/giảm tự thân (Increment/Decrement Operator): ++, --
-	- Toán tử logic (Logical Operator): AND, OR, NOT
+	- Toán tử logic (Logical Operator/Boolean Operator): AND, OR, NOT
 
 	Ví dụ:
 		5		+		5		=			  10
@@ -1378,6 +1379,10 @@ Con người nghĩ ra các con số và phép tính, họ sẽ làm toán thủ 
 		-> Máy tính toán Computer (n) / Compute (v).
 
 	-> Biết cách giải một bài toán ở ngoài đời thì mới có thể lập trình được.
+
+* Lưu ý: Đối với phép gán và phép so sánh.
+	- Một số ngôn ngữ sử dụng kí tự "=" để gán giá trị và sử dụng "==" để so sánh giá trị.
+	- Một số ngôn ngữ sử dụng kí tự ":=" để gán giá trị và sử dụng "=" để so sánh giá trị.
 
 --------------------------------------------------------------------------------
 
@@ -2494,7 +2499,7 @@ Trong cuộc sống, dấu trừ (-) rất dễ để biểu diễn, có tác d�
 
 Máy tính (ngôn ngữ C) hỗ trợ và cung cấp một loạt các phép toán (Operator) để tính trên các con số.
 
-	- Các phép toán (Operator) cơ bản có thể sử dụng:
+	- Các toán tử (Operator) cơ bản có thể sử dụng:
 		+ Cộng: 			+
 		+ Trừ: 				-
 		+ Nhân: 			*
@@ -2523,7 +2528,6 @@ Máy tính (ngôn ngữ C) hỗ trợ và cung cấp một loạt các phép to�
 				<=	(bé hơn hoặc bằng): 
 				!=	(khác / không bằng): để nói rằng hai vế khác nhau, ký hiệu "!" được hiểu là phủ định.
 				==	(bằng bằng): được hiểu là vế trái bằng vế phải.
-					(Vì dấu "=" được dùng để gán (Assignment Operator) giá trị, nên để so sánh hai đại lượng và kết luận chúng bằng nhau thì phải sử dụng ký hiệu "==")
 
 			* Kết quả của một phép/biểu thức so sánh là đúng hoặc sai. Vì vậy, ta có thể lưu giá trị (tính đúng/sai) của biểu thức vào trong một biến.
 				- Quy ước (trong ngôn ngữ C):
@@ -2543,11 +2547,14 @@ Máy tính (ngôn ngữ C) hỗ trợ và cung cấp một loạt các phép to�
 --------------------------------------------------------------------------------
 
 	- Số toán hạng là lượng số/số ngôi/đối tượng đang thực hiện phép toán.
+	
+------------------------------------------------------------
+
 		+ 2 ngôi: cần tối thiểu 2 biến (2 vế ở 2 bên) để tính toán.
 
 ------------------------------------------------------------
 
-		+ 1 ngôi (Tăng/Giảm tự thân - Increment/Decrement Operator): chỉ cần 1 biến là đã có thể tính toán.
+		+ 1 ngôi (Tăng/Giảm tự thân/từ từ - Increment/Decrement Operator): chỉ cần 1 biến là đã có thể tính toán.
 			-> Chỉ duy nhất một toán hạng (giá trị nhập vào).
 
 			Kí hiệu:
@@ -2985,7 +2992,7 @@ Khi trong code có quá nhiều if-else lồng nhau (Nested) do trục số nhi�
 		+ Sở dĩ kí tự (char) có thể sử dụng trong switch-case là vì nó được chống lưng bởi một con số nguyên (int) trong bảng mã ASCII.
 		+ Không được sử dụng dạng chuỗi hoặc số thực (float, double) - một loại số tương đối, vì giá trị giữa những số thực với nhau sẽ không chính xác khi có thể có vô hạn phần thập phân, đó là do chúng ta đang sử dụng chuẩn IEEE 754 để biểu diễn số thực và chỉ biểu diễn ở mức gần đúng (ví dụ: 0.1 + 0.2 = 0.30000000000000004).
 			* IEEE (Institute of Electrical and Electronics Engineers): Hội Kỹ sư Điện và Điện tử - một tổ chức phi lợi nhuận. Họ tổ chức rất nhiều phiên họp, mỗi phiên họp bàn luận về một chủ đề và được đánh một con số.
-		+ Trong Java, tuy vẫn không hỗ trợ kiểu dữ liệu số nguyên long, nhưng lại hỗ trợ những kiểu dữ liệu phức tạp (ví dụ: Integer, Character, String...), đó là vì bản thân những kiểu dữ liệu phức tạp này đã chứa sẵn phương thức equals() ở bên trong.
+		+ Trong Java, tuy không hỗ trợ kiểu dữ liệu số nguyên long vì khoảng giá trị rất rộng (phải so sánh nhiều), nhưng lại hỗ trợ những kiểu dữ liệu phức tạp (ví dụ: Integer, Character, String...), đó là vì bản thân những kiểu dữ liệu phức tạp này đã chứa sẵn phương thức equals() ở bên trong.
 
 		Ví dụ: thử sử dụng loại số tương đối (số thực) trong câu lệnh switch-case
 			
@@ -4140,7 +4147,7 @@ Bước 04: Tiến hành thiết kế chức năng cho hàm bên trong thân hà
 Thư viện (tập tin) trên ổ cứng chứa sẵn các hàm / xử lý và chỉ việc lấy ra sử dụng.
 	-> Cần biết thư viện nào chứa hàm gì để tái sử dụng.
 
-Tên của thư viện (Header file) với định dạng .h, sẽ giúp phân loại các hàm và gom những hàm có chung mục đích sử dụng lại với nhau.
+Tên của thư viện / tệp tiêu đề (Header file) với định dạng .h, sẽ giúp phân loại các hàm và gom những hàm có chung mục đích sử dụng lại với nhau.
 	-> Gom những hàm cùng xử lý cho một vấn đề vào cùng một nơi.
 		(Lập trình thủ tục / Lập trình hàm.)
 
@@ -6046,7 +6053,7 @@ Toàn bộ các hàm/câu lệnh (mã máy) đã được biên dịch (gói tro
 
 [2. DATA SEGMENT: CHỨA BIẾN TOÀN CỤC]
 
-Vùng dữ liệu để sử dụng chung, những biến tĩnh (static) và những biến được khai báo toàn cục (có sẵn ngay khi chương trình được nạp, vượt ra khỏi phạm vi của hàm) sẽ không nằm chung với những câu lệnh đã được biên dịch ở vùng code segment, mà sẽ nằm riêng ở khu vực này. Mục đích là để dễ dàng quản lý và sử dụng, vì đây là những biến mà hàm nào cũng có thể nhìn thấy được.
+Vùng dữ liệu để sử dụng chung, những biến tĩnh (static) và những biến được khai báo toàn cục (có sẵn ngay khi chương trình được nạp, vượt ra khỏi phạm vi của hàm) sẽ không nằm chung với những câu lệnh đã được biên dịch ở vùng Text, mà sẽ nằm riêng ở khu vực này. Mục đích là để dễ dàng quản lý và sử dụng, vì đây là những biến mà hàm nào cũng có thể nhìn thấy được.
 	-> Vùng chứa biến toàn cục và biến tĩnh.
 
 	Ví dụ:
@@ -7112,9 +7119,38 @@ Tất cả các hàm liên quan đến xử lý chuỗi đều luôn nhận tham
 
 [TẬP TIN / TỆP - FILE]
 
-	* Thiết bị lưu trữ - Bộ nhớ thứ cấp (Secondary storage) / Bộ nhớ điện tĩnh/Bộ nhớ bất biến/Bộ nhớ không khả biến (Non-volatile memory): ổ đĩa (HDD, SSD, FDD), đĩa quang (CD, DVD), băng từ, băng giấy đục lỗ, thẻ bấm lỗ...
+	* Bộ nhớ tạm thời - Bộ nhớ chính (Primary Storage / Secondary Memory): ROM, RAM (DRAM), Cache (SRAM)...
 
-	* Bộ nhớ tạm thời - Bộ nhớ chính (Primary storage): ROM, RAM (DRAM), Cache (SRAM)...
+	* Thiết bị lưu trữ - Bộ nhớ thứ cấp (Secondary Storage / Secondary Memory) / Bộ nhớ điện tĩnh/Bộ nhớ bất biến/Bộ nhớ không khả biến (Non-volatile memory): ổ đĩa (HDD, SSD, FDD), đĩa quang (CD, DVD), băng từ, băng giấy đục lỗ, thẻ bấm lỗ...
+
+Toàn bộ dữ liệu trong máy tính sẽ được chứa dưới dạng số nhị phân (một chuỗi các số 0 và 1).
+	- Bất kể là hình ảnh, âm thanh, văn bản,..., tất cả đều sẽ được lưu trữ dưới dạng số nhị phân.
+	- Riêng mỗi số 0 hoặc 1 sẽ là một bit.
+		+ Khi nhiều bit ở cùng với nhau sẽ tạo thành một cụm / lốc 8 bit, được gọi là 1 Byte.
+		+ Vì là số nhị phân, nên mọi thứ trong khoa học máy tính đều là luỹ thừa của hai.
+		+ Khi quy đổi đơn vị, có thể sử dụng luỹ thừa của hai để quy đổi chính xác (ví dụ: 1 kB = 2^10 B), hoặc quy đổi tương đương theo hệ 10 (ví dụ: 1 kB ≈ 1000 B).
+
+CPU sẽ là trung tâm xử lý dữ liệu, là loại phần cứng chuyên xử lý dữ liệu ở dạng nhị phân (lấy dữ liệu đang ở dạng nhị phân để đem đi tính toán).
+	- Bên trong có một bộ nhớ với dung lượng nhỏ, vừa đủ để tạm thời chứa những dữ liệu mà nó đang xử lý.
+	- Nhưng CPU không phải là nơi để lưu trữ dữ liệu lâu dài.
+
+Bộ nhớ tạm thời (ví dụ: RAM) là phần cứng thích hợp hơn để lưu trữ một lượng lớn dữ liệu.
+	- Chương trình và dữ liệu mà chương trình cần sử dụng sẽ được chứa trong RAM.
+	- CPU có thể đọc dữ liệu từ RAM và cũng có thể lưu dữ liệu (kết quả xử lý) xuống RAM.
+	- RAM có tốc độ đọc và ghi rất nhanh, thường chỉ là nanô giây (1 nanô giây = 0.000 000 001 giây).
+	- Nhưng dữ liệu trong RAM sẽ không tồn tại vĩnh viễn mà sẽ bị mất mỗi khi tắt máy tính.
+
+Thiết bị lưu trữ (ví dụ: Ổ đĩa) là một phần cứng tách biệt với RAM và CPU.
+	- Cho phép lấy dữ liệu trong ổ đĩa, đưa vào RAM và để CPU xử lý (và ngược lại).
+	- Đổi lại, ổ đĩa có tốc độ đọc và ghi rất chậm, thường chỉ là nanô giây (1 nanô giây = 0.000 000 001 giây).
+		+ Dữ liệu được truyền theo các khối (4 kB, 8 kB,...).
+		+ Mỗi khối tốn ≈ 10 mili giây để đọc.
+		+ Trong khoảng thời gian đó, CPU đã có thể thực hiện hàng triệu xử lý.
+	- Nếu được lưu trữ trong ổ đĩa, chương trình và dữ liệu sẽ không bị mất đi sau khi tắt máy tính.
+
+Để xử lý một lượng lớn dữ liệu trong ổ đĩa, nhưng vẫn giảm thiểu số lần phải truy cập ổ đĩa, cần phải sử dụng đến một cơ sở dữ liệu.
+
+------------------------------------------------------------
 
 Tuy cũng được sử dụng để lưu trữ, nhưng mỗi lần tắt máy hoặc cúp điện thì dữ liệu (biến, câu lệnh...) trong RAM sẽ bị mất, không giống như ổ đĩa khi có thể chứa dữ liệu (tập tin...) bền vững theo thời gian.
 
@@ -7124,7 +7160,7 @@ Tuy cũng được sử dụng để lưu trữ, nhưng mỗi lần tắt máy h
 
 	-> Tập tin giúp lưu trữ dữ liệu một cách dài lâu.
 
-*Tập tin (File): nơi lưu trữ thông tin, dữ liệu chuyên nghiệp (Database).
+* Tập tin (File): một trong những nơi để lưu trữ thông tin, dữ liệu chuyên nghiệp.
 
 	Ví dụ: khi đăng ký tài khoản ở một Website.
 
@@ -7642,6 +7678,9 @@ Trong một chương trình C/C++ sẽ có hai loại tập tin chính.
 			+ Tên tập tin của phần định nghĩa sẽ trùng với tên của tập tin thư viện (*.h), nhưng trước khi bắt đầu tiến hành định nghĩa thì cần phải gọi (include / import) tên của những hàm sẽ được định nghĩa vào.
 
 ==========================================================================================
+
+* Tham khảo thêm:
+	- Stanford CS105 - Introduction to Computers Full Course: https://youtube.com/playlist?list=PLoROMvodv4rPzLcXBhbCFt8ahPrQGFSmN&si=bQz2gJxkydNdhvgQ
 
 ==========================================================================================
 
